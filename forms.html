@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Forms</title>
+        </head>
+        <body>
+            <h1>Personal details form</h1>
+            <form>
+                <fieldset>
+                    <legend><h3>Personal Details</h3></legend>
+                <label>Name</label>
+                <input type="name" id="name"><br><br>
+                <label>Email ID</label>
+                <input type="text" id="email"><br><br>
+                <label>Contact Number</label>
+                <input type="password" id="contact"><br><br> 
+                <label>Gender</label><br>
+                <input type="radio" id="female" name="gender" value="Female"> Female<br>
+                <input type="radio" id="male" name="gender" value="Male"> Male<br><br>
+                <label>Favourite city</label><br>
+                <input type="checkbox" id="city" value="Baku">Baku<br>
+                <input type="checkbox" id="city" value="Shusha">Shusha<br><br>
+                <label>Your favourite sports</label>
+                <select name="sports" id="sports">
+                    <option value="Footbal">Footbal</option>
+                    <option value="Basketball">Basketball</option>
+                    <option value="Volleyball">Volleyball</option>
+                </select><br><br>
+                <input type="submit">
+                </fieldset>
+            </form><br>
+            <form action="/action_page.php"
+                oninput="x.value=parseInt(a.value)*parseInt(b.value)">
+                <input type="number" id="a" name="a">*
+                <input type="number" id="b" name="b">=
+                <output name="x" for="a b"></output><br><br>
+            </form>
+        </body>
+    </html>
